@@ -1,13 +1,109 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My First Website</title>
+    <title>Northern88 Construction</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111827;
+            color: white;
+        }
+
+        header {
+            background: #0f172a;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #f59e0b;
+            color: black;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #d97706;
+        }
+
+        .section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .card {
+            background: #1f2937;
+            padding: 20px;
+            margin: 10px auto;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0f172a;
+            color: #94a3b8;
+            margin-top: 40px;
+        }
+    </style>
 </head>
 <body>
-    <h1>Hello! Ako si Roberto 👋</h1>
-    <p>Welcome sa first website ko!</p>
 
-    <h2>About Me</h2>
-    <p>Gumagawa ako ng YouTube content at nag-aaral ng tech 🚀</p>
+<header>
+    NORTHERN88 CONSTRUCTION
+</header>
+
+<div class="hero">
+    <h1>Building Your Future 🔨</h1>
+    <p>Quality construction services you can trust.</p>
+    <a class="btn" href="#">Contact Us</a>
+</div>
+
+<div class="section">
+    <h2>Our Services</h2>
+
+    <div class="card">
+        🏗️ Residential Construction<br>
+        Houses, renovations, extensions
+    </div>
+
+    <div class="card">
+        🏢 Commercial Projects<br>
+        Offices, buildings, warehouses
+    </div>
+
+    <div class="card">
+        🔧 Repairs & Maintenance<br>
+        Fast and reliable service
+    </div>
+</div>
+
+<footer>
+    © 2026 Northern88 Construction. All rights reserved.
+</footer>
+
 </body>
-</html>
